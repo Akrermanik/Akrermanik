@@ -1,6 +1,11 @@
-# 💫 About Me:
-Aspiring Software Developer with a foundation in Java, Data Structures & Algorithms, and object-oriented programming.  Currently learning Spring Boot and modern development practices while working on real-world projects to strengthen problem-solving, system design, and software engineering skills. 
+# 💫 Aniket Kumar Rai:
+ 
+ I am a Computer Science student passionate about software development, problem-solving, and building impactful applications.
 
+🌱 Currently learning Spring Boot, REST APIs, and Backend Development
+💻 Practicing Data Structures & Algorithms in Java
+🔭 Building real-world projects to strengthen software engineering skills
+⚡ Interested in Backend Development, System Design, and AI-powered Applications
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aniketrai_009) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aniket-kumar-rai-1836a224b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aniketrai723@gmail.com) 
@@ -12,4 +17,4 @@ Aspiring Software Developer with a foundation in Java, Data Structures & Algorit
 ---
 [![](https://komarev.com/ghpvc/?username=Akrermanik&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
