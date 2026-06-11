@@ -2,10 +2,10 @@
  
  I am a Computer Science student passionate about software development, problem-solving, and building impactful applications.
 
-🌱 Currently learning Spring Boot, REST APIs, and Backend Development
-💻 Practicing Data Structures & Algorithms in Java
-🔭 Building real-world projects to strengthen software engineering skills
-⚡ Interested in Backend Development, System Design, and AI-powered Applications
+ Currently learning Spring Boot, REST APIs, and Backend Development.
+ Practicing Data Structures & Algorithms in Java.
+ Building real-world projects to strengthen software engineering skills.
+ Interested in Backend Development, System Design, and AI-powered Applications.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aniketrai_009) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aniket-kumar-rai-1836a224b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aniketrai723@gmail.com) 
