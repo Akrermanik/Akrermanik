@@ -2,8 +2,6 @@
  
  I am a Computer Science student passionate about software development, problem-solving, and building impactful applications.
 
- Currently learning Spring Boot, REST APIs, and Backend Development.
- Practicing Data Structures & Algorithms in Java.
  Building real-world projects to strengthen software engineering skills.
  Interested in Backend Development, System Design, and AI-powered Applications.
 
